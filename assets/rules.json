@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+    },
+    "condition": {
+      "domainType": "thirdParty",
+      "urlFilter": "<all_urls>",
+      "resourceTypes": ["xmlhttprequest"],
+      "requestMethods": ["get","post"]
+    }
+  }
+]
